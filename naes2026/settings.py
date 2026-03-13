@@ -43,6 +43,7 @@ INSTALLED_APPS = [
 
     # Ativar meus apps
     "website.apps.WebsiteConfig",
+    "ordem_servico.apps.OrdemServicoConfig",
 ]
 
 MIDDLEWARE = [

@@ -21,5 +21,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     # Importar urls dos apps
     path("", include("website.urls")),
+    path("servico", include("ordem_servico.urls")),
+    
 
 ]
